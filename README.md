@@ -1,4 +1,4 @@
-🍊 Swiggy TableMate – Campus Dining & Social Food Discovery Platform
+**🍊 Swiggy TableMate – Campus Dining & Social Food Discovery Platform**
 
 ### Good Food. Better Company.
 
